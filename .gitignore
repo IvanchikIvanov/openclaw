@@ -1,0 +1,22 @@
+# Secrets
+.env
+openclaw.json
+auth-profiles.json
+agents/main/agent/auth-profiles.json
+credentials/
+identity/
+devices/
+
+# Runtime state
+agents/main/sessions/*.jsonl
+telegram/
+cron/
+logs/
+update-check.json
+
+# Backups
+*.bak
+*.bak.*
+
+# Git / nested repo
+workspace/

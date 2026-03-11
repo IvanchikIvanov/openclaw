@@ -1,0 +1,19 @@
+{
+  "network": {
+    "proxy": {
+      "http": "${HTTP_PROXY}",
+      "https": "${HTTPS_PROXY}",
+      "noProxy": ["localhost", "127.0.0.1"]
+    }
+  },
+  "channels": {
+    "telegram": {
+      "enabled": true,
+      "dmPolicy": "pairing",
+      "botToken": "YOUR_BOT_TOKEN",
+      "groupPolicy": "allowlist",
+      "streaming": "partial",
+      "proxy": "${HTTPS_PROXY}"
+    }
+  }
+}
